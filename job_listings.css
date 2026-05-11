@@ -1,0 +1,184 @@
+body {
+    background-color: #effafa;
+    margin: 0;
+    padding: 0;
+    font-family: 'League Spartan', sans-serif;
+}
+
+.header {
+    height: 160px;
+    background-color: #750433;
+}
+
+.main {
+    max-width: 1110px;
+    margin: -36px auto 50px auto;
+    padding: 0 20px;
+}
+
+.filter-bar {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 15px 20px -10px #7e0523;
+    margin-bottom: 40px;
+}
+
+.filter-tags-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.filter-tag {
+    background-color: white;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.filter-tag .tag-name {
+    color: #7e0523;
+    font-weight: 700;
+    padding: 6px 10px;
+}
+
+.remove-tag-btn {
+    background-color: #b80d38;
+    color: white;
+    border: none;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.remove-tag-btn:hover {
+    background-color: #7e0523; 
+}
+
+.clear {
+    background: none;
+    border: none;
+    color: #7e0523;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.clear:hover {
+    color: #b80d38;
+    text-decoration: underline;
+}
+
+.job-item {
+    background-color: white;
+    margin-bottom: 24px;
+    padding: 32px 40px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 15px -5px #7e0523;
+}
+
+.featured-item {
+    border-left: 5px solid #7e0523;
+}
+
+.job-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.company-logo {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+}
+
+.company-name {
+    color: #b80d38;
+    font-weight: 700;
+    margin-right: 16px;
+}
+
+.label {
+    color: white;
+    padding: 6px 10px 4px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-right: 8px;
+}
+
+.new-label { background-color: #b80d38; }
+.featured-label { background-color: #473338; }
+
+.job-position {
+    font-size: 20px;
+    font-weight: 700;
+    color: black;
+    margin: 8px 0;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.job-position:hover {
+    color: #7e0523;
+}
+
+.job-meta {
+    color: #473338;
+    font-weight: 500;
+}
+
+.job-categories span {
+    background-color: white;
+    color: #7e0523;
+    font-weight: 700;
+    padding: 8px 10px;
+    border-radius: 4px;
+    margin-left: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.job-categories span:hover {
+    background-color: #7e0523;
+    color: white;
+}
+
+@media (max-width: 780px) {
+    .job-item {
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+        padding-top: 40px;
+    }
+    .company-logo {
+        position: absolute;
+        top: -24px;
+        width: 48px;
+        height: 48px;
+    }
+    .job-categories {
+        border-top: 1px solid white;
+        width: 100%;
+        margin-top: 16px;
+        padding-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .job-categories span {
+        margin-left: 0;
+    }
+}
